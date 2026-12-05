@@ -16,6 +16,7 @@ WORKDIR /app
 USER root
 ENV DEBIAN_FRONTEND=noninteractive
 RUN apt-get update \
+    && apt-get upgrade -y \
     && apt-get install -y python3 libatomic1 libx11-6 \
     && apt-get clean
 
